@@ -38,11 +38,9 @@ GitHub Actions performs the following steps:
 
 1. **Secret scanning:** Gitleaks checks the repository for exposed secrets.
 2. **Image building:** Docker Buildx builds the frontend and backend container images.
-3. **Vulnerability scanning:** Trivy scans the images and fails the pipeline when fixable HIGH or CRITICAL vulnerabilities are found.
+3. **Vulnerability scanning:** Trivy scans the images and fails the pipeline when HIGH or CRITICAL vulnerabilities are found.
 4. **Image publishing:** The resulting images are published to Docker Hub.
 5. **GitOps update:** The pipeline updates the image tags in the `linklite-gitops` repository using the commit SHA.
-
-This keeps application changes, container images, and Kubernetes deployment manifests connected through the CI workflow.
 
 ## GitOps Deployment
 
