@@ -1,0 +1,9 @@
+[submodule "linklite-app"]
+	path = linklite-app
+	url = https://github.com/firas1438/linklite-app.git
+[submodule "linklite-gitops"]
+	path = linklite-gitops
+	url = https://github.com/firas1438/linklite-gitops.git
+[submodule "linklite-playbooks"]
+	path = linklite-playbooks
+	url = https://github.com/firas1438/linklite-playbooks.git
